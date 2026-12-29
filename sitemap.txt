@@ -6,12 +6,10 @@ https://blog-222ow0l1.maozi.io/app/LocalMusicSupport.html
 https://blog-222ow0l1.maozi.io/app/LocalMusicPrivacy.html
 https://blog-222ow0l1.maozi.io/app/iPasteSupport.html
 https://blog-222ow0l1.maozi.io/app/LocalNotesSupport.html
-https://blog-222ow0l1.maozi.io/MyMusicPlayerSupport.html
 https://blog-222ow0l1.maozi.io/app/MyMusicPlayerSupport.html
 https://blog-222ow0l1.maozi.io/app/iPastePrivacy.html
 https://blog-222ow0l1.maozi.io/app/LocalNotesPrivacy.html
 https://blog-222ow0l1.maozi.io/about/index.html
-https://blog-222ow0l1.maozi.io/MyMusicPlayerPrivacy.html
 https://blog-222ow0l1.maozi.io/app/MyMusicPlayerPrivacy.html
 https://blog-222ow0l1.maozi.io/Server-Nginx-Local-Https.html
 https://blog-222ow0l1.maozi.io/Server-Redis-Configuration.html
